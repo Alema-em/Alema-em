@@ -1,175 +1,84 @@
-<!--
-GitHub profile README for https://github.com/Alema-em
--->
-
-<div align="center">
-
-# Hey, I'm Alema Emran <img src="wave.gif" width="32" alt="Waving hello" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=800&color=58A6FF&center=true&vCenter=true&multiline=false&width=680&height=36&lines=Computer+Science+student;BITS+Pilani+Dubai;Full-stack+products+%2B+applied+AI;Open+to+software+engineering+internships" alt="Typing tagline: Computer Science student at BITS Pilani Dubai" />
-
-**Computer Science · BITS Pilani Dubai**
-<br />
-Full-stack products, applied AI and design-aware engineering
-
-[Portfolio](https://alema-em-portfolio.alema.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/alemaemran) · [Email](mailto:alemaemran@gmail.com) · [GitHub](https://github.com/Alema-em)
-
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
-[![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
-[![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://www.java.com/)
-
-**Open to software engineering internships** · Dubai · remote · India
-
-</div>
-
----
-
-## About
-
-I am a CS student at **BITS Pilani Dubai Campus** who ships end-to-end products: authenticated web apps, local LLM tools and operational software for real businesses.
-
-I care about how a product looks, how it is built and how it is explained. Recent work includes a **simulation study of risk-sensitive ranking under unreliable AIoT telemetry** (manuscript under review).
-
-**Right now:** production-grade TypeScript apps, applied ranking / ML and DSA for internships.
-
----
-
-## Featured projects
-
-The work I want recruiters to open first. Each card links to the repo and to a live demo when one exists.
-
-<table>
-<tr>
-<td valign="top" width="50%">
-
-### [MarketMate](https://github.com/Alema-em/MarketMate)
-**Full-stack portfolio tracker with a Gemini investing copilot**
-
-Google-authenticated dashboard for holdings, watchlists and live P/L. Quotes come through Next.js API routes (Alpha Vantage, cached). A Gemini copilot explains diversification from the user’s actual portfolio and refuses buy/sell advice.
-
-`Next.js 15` `TypeScript` `Firebase` `Gemini` `Tailwind`
-
-[Repo](https://github.com/Alema-em/MarketMate) · [Live demo](https://market-mate-beta.vercel.app)
-
-</td>
-<td valign="top" width="50%">
-
-### [Lama OS](https://github.com/Alema-em/LamaOs)
-**Personal operating system for fitness, DSA, projects and internships**
-
-SSR web app with Google/email auth, a unified dashboard, streak tracking and per-user state in Postgres. Row Level Security keeps every log private to the signed-in account.
-
-`React 19` `TypeScript` `TanStack Start` `Supabase` `Tailwind`
-
-[Repo](https://github.com/Alema-em/LamaOs) · [Live demo](https://lama-os.vercel.app)
-
-</td>
-</tr>
-<tr>
-<td valign="top" width="50%">
-
-### [BrandkitAI](https://github.com/Alema-em/BrandkitAI)
-**One-line idea → structured brand kit, locally**
-
-Turns a business prompt into palette, type pairing, SVG logo concept, site mockup, moodboard, social previews and a downloadable PDF. Runs on a local Llama 3.1 model through Ollama — no cloud API key required.
-
-`Python` `Flask` `Ollama` `HTML/CSS/JS`
-
-[Repo](https://github.com/Alema-em/BrandkitAI)
-
-</td>
-<td valign="top" width="50%">
-
-### [PlantOS](https://github.com/Alema-em/plantos)
-**Nursery inventory for owners and floor workers**
-
-Role-based stock system: owner/manager vs worker views, MySQL persistence, OCR intake, catalog images and i18n. Built for a real nursery workflow, not a toy CRUD demo.
-
-`Python` `Flask` `MySQL` `EasyOCR` `Pandas`
-
-[Repo](https://github.com/Alema-em/plantos)
-
-</td>
-</tr>
-<tr>
-<td valign="top" width="50%">
-
-### [Telemetry-aware risk ranking](https://github.com/Alema-em/telemetry-aware-risk-ranking)
-**Risk-sensitive ranking when device telemetry is noisy or lost**
-
-Simulation-first study comparing MAP, CVaR and a hybrid ranker under context noise and bursty packet loss. Reproducible Python package, frozen configs, unit tests and a manuscript under review.
-
-`Python` `LightGBM` `CVaR` `pytest`
-
-[Repo](https://github.com/Alema-em/telemetry-aware-risk-ranking)
-
-</td>
-<td valign="top" width="50%">
-
-### [Codecanvas](https://github.com/Alema-em/Codecanvas)
-**Step-through Python visualizer with local-LLM explanations**
-
-Simulates execution, highlights the active line and generates explanations with Ollama. Aimed at CS students who need to *see* loops and control flow, not just read them.
-
-`Python` `Flask` `JavaScript` `Ollama`
-
-[Repo](https://github.com/Alema-em/Codecanvas)
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><strong>More shipped work</strong></summary>
-
-- **[Lama OS](https://github.com/Alema-em/LamaOs)** — personal OS for fitness, DSA, projects and internships (React 19, TanStack Start, Supabase). [Live demo](https://lama-os.vercel.app)
-- **[MarketMate](https://github.com/Alema-em/MarketMate)** — full-stack portfolio tracker with Firebase auth, live quotes and a Gemini copilot. [Live demo](https://market-mate-beta.vercel.app)
-- **[Personal Intelligence OS](https://github.com/Alema-em/personal-intelligence-os)** — energy-aware task planner in Streamlit. [Live demo](https://tasktrackeri.streamlit.app/)
-- **[Implants Nursery](https://github.com/Alema-em/implants-nursery)** — production marketing site for a nursery business. [Live](https://implants-nursery.vercel.app)
-- **[Currency Converter API](https://github.com/Alema-em/CurrencyConverterAPI)** — Java + Maven app that fetches live FX rates and handles invalid codes
-- **[Smart Academic Planner](https://github.com/Alema-em/Smart-Academic-Planner)** — Java OOP course / assessment tracker with a desktop UI
-
-</details>
-
----
-
-## Tech
+<img src="assets/hero.svg" width="100%" alt="Alema Emran, Computer Science at BITS Pilani Dubai. Designs it, builds it. Open to software engineering internships.">
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,java,react,nextjs,html,css,tailwind,nodejs,flask,firebase,supabase,mysql,git,figma&perline=8" alt="Tech stack icons" />
+  <a href="https://alema-em-portfolio.alema.workers.dev/"><img src="assets/btn-portfolio.svg" height="38" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/alemaemran"><img src="assets/btn-linkedin.svg" height="38" alt="LinkedIn"></a>
+  <a href="mailto:alemaemran@gmail.com"><img src="assets/btn-email.svg" height="38" alt="Email me"></a>
 </p>
 
-| | |
-|---|---|
-| **Languages** | TypeScript, JavaScript, Python, Java, SQL, C |
-| **Frontend** | React, Next.js, HTML/CSS, Tailwind, Framer Motion |
-| **Backend & data** | Flask, Node.js, Firebase Auth/Firestore, Supabase (Auth + Postgres), MySQL, REST APIs |
-| **AI / ML** | Ollama (Llama 3.1), Google Gemini, LightGBM, ranking under uncertainty |
-| **Design** | Figma, Illustrator, After Effects |
+<p align="center">
+  <b>Looking for software engineering internships:</b> remote now and on-site in Dubai for summer 2027.
+</p>
 
----
+## Selected work
 
-## Experience
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Alema-em/vigil"><img src="assets/vigil.jpg" width="100%" alt="Vigil fraud monitoring dashboard"></a>
+      <h3>Vigil</h3>
+      Real-time card fraud monitor that scores each payment and explains every flag.
+      <br><br>
+      <sub>FastAPI · Redis · Postgres · scikit-learn · React</sub>
+      <br><br>
+      <a href="https://github.com/Alema-em/vigil"><b>Code</b></a> · <a href="https://github.com/Alema-em/vigil/blob/main/docs/evaluation.md">Evaluation</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://echo-chi-ivory.vercel.app/"><img src="assets/echo.jpg" width="100%" alt="ECHO map of rescue robots and survivor signals"></a>
+      <h3>ECHO</h3>
+      Command screen for rescue robots after an earthquake that stays usable when radios drop. Solo build.
+      <br><br>
+      <sub>Next.js · TypeScript · Tailwind</sub>
+      <br><br>
+      <a href="https://echo-chi-ivory.vercel.app/"><b>Live demo</b></a> · <a href="https://github.com/Alema-em/UXcelerate">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://lama-os.vercel.app"><img src="assets/lamaos.jpg" width="100%" alt="LamaOS landing page"></a>
+      <h3>LamaOS</h3>
+      One private dashboard for DSA, fitness, projects and internships.
+      <br><br>
+      <sub>React 19 · TanStack Start · Supabase</sub>
+      <br><br>
+      <a href="https://lama-os.vercel.app"><b>Live demo</b></a> · <a href="https://github.com/Alema-em/LamaOs">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://market-mate-beta.vercel.app"><img src="assets/marketmate.jpg" width="100%" alt="MarketMate portfolio ledger"></a>
+      <h3>MarketMate</h3>
+      Portfolio tracker with live P/L and a Gemini copilot that never gives buy or sell advice.
+      <br><br>
+      <sub>Next.js 15 · Firebase · Gemini</sub>
+      <br><br>
+      <a href="https://market-mate-beta.vercel.app"><b>Live demo</b></a> · <a href="https://github.com/Alema-em/MarketMate">Code</a>
+    </td>
+  </tr>
+</table>
 
-**Digital Media & Marketing Lead** — [Axiomaera](https://axiomaera.com/) *(Feb 2026 – July 2026)*  
-Verifiable trust infrastructure. I owned brand systems across web, social and launch campaigns and sat on the design ↔ engineering handoff so product surfaces stayed on-brand without slowing shipping.
+## Research
 
----
+- **Accepted:** *Belief-Age-Aware Intervention Scheduling under Intermittent IoT Sensing*, COMSNETS 2027 Graduate Forum
+- **Under review:** journal manuscript on decision making with unreliable telemetry (co-author) · [code](https://github.com/Alema-em/telemetry-aware-risk-ranking)
 
-## Education
+## Also built
 
-**B.E. Computer Science** — BITS Pilani, Dubai Campus  
-2024 – 2028 (expected)
+- [Zone gateway](https://github.com/Alema-em/isie2027): ESP32 sensor nodes and a Raspberry Pi that decides when to wait, query or act
+- [PlantOS](https://github.com/Alema-em/plantos): nursery inventory with worker and owner roles
+- [BrandkitAI](https://github.com/Alema-em/BrandkitAI): one-line idea to brand kit with a local LLM
+- [BTF Photobooth](https://github.com/Alema-em/btf-photobooth): photo booth for Freshers Orientation 2026
 
----
+## Toolkit
 
-## Contact
+**Code:** TypeScript, Python, Java, JavaScript, SQL, C<br>
+**Build:** React, Next.js, Tailwind, FastAPI, Flask, Node.js, Postgres, Redis, Supabase, Firebase, Docker<br>
+**ML and AI:** scikit-learn, LightGBM, Gemini, Ollama<br>
+**Design:** Figma, Illustrator, After Effects
 
-I read every note about internships, research and interesting product problems.
+## Leadership
 
-- **Email:** [alemaemran@gmail.com](mailto:alemaemran@gmail.com)
-- **Campus email:** [f20240278@dubai.bits-pilani.ac.in](mailto:f20240278@dubai.bits-pilani.ac.in)
-- **LinkedIn:** [linkedin.com/in/alemaemran](https://www.linkedin.com/in/alemaemran)
-- **Portfolio:** [alema-em-portfolio.alema.workers.dev](https://alema-em-portfolio.alema.workers.dev/)
+- **Events Head**, BITS Tech Fest
+- **Digital Creations Board Head**, BITS Sports Festival
+- **Events Co-lead**, Cyberthorn
+- **Blockchain Research Lead**, AGCOE
+
+<p align="center"><sub>B.E. Computer Science · BITS Pilani Dubai Campus · 2024 to 2028 · CGPA 8.61</sub></p>
