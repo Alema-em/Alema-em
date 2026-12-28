@@ -17,11 +17,11 @@
     <td width="50%" valign="top">
       <a href="https://github.com/Alema-em/vigil"><img src="assets/vigil.jpg" width="100%" alt="Vigil fraud monitoring dashboard"></a>
       <h3>Vigil</h3>
-      Real-time card fraud monitor that scores each payment and explains every flag.
+      Real-time card fraud monitor that scores each payment and explains every flag. Caught all 70 held-out fraud episodes on synthetic data with 87 ms p95 at 100 transactions a second.
       <br><br>
       <sub>FastAPI · Redis · Postgres · scikit-learn · React</sub>
       <br><br>
-      <a href="https://github.com/Alema-em/vigil"><b>Code</b></a> · <a href="https://github.com/Alema-em/vigil/blob/main/docs/evaluation.md">Evaluation</a>
+      <a href="https://alema-em.github.io/vigil/"><b>Live demo</b></a> · <a href="https://github.com/Alema-em/vigil">Code</a> · <a href="https://github.com/Alema-em/vigil/blob/main/docs/evaluation.md">Evaluation</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://echo-chi-ivory.vercel.app/"><img src="assets/echo.jpg" width="100%" alt="ECHO map of rescue robots and survivor signals"></a>
@@ -51,6 +51,19 @@
       <sub>Next.js 15 · Firebase · Gemini</sub>
       <br><br>
       <a href="https://market-mate-beta.vercel.app"><b>Live demo</b></a> · <a href="https://github.com/Alema-em/MarketMate">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://alema-em.github.io/my-2027/#demo"><img src="assets/my2027.jpg" width="100%" alt="My 2027 planner on three phone screens"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>My 2027</h3>
+      Phone planner that picks one main thing each day and turns a spoken diary into updates. Works offline.
+      <br><br>
+      <sub>JavaScript · Web Speech API · service worker</sub>
+      <br><br>
+      <a href="https://alema-em.github.io/my-2027/#demo"><b>Live demo</b></a> · <a href="https://github.com/Alema-em/my-2027">Code</a>
     </td>
   </tr>
 </table>
