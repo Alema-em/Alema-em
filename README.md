@@ -17,23 +17,32 @@
     <td width="50%" valign="top">
       <a href="https://github.com/Alema-em/vigil"><img src="assets/vigil.jpg" width="100%" alt="Vigil fraud monitoring dashboard"></a>
       <h3>Vigil</h3>
-      Real-time card fraud monitor that scores each payment and explains every flag. Caught all 70 held-out fraud episodes on synthetic data with 87 ms p95 at 100 transactions a second.
+      Real-time card fraud monitor that scores each payment and explains every flag. Caught all 81 held-out fraud episodes on synthetic data with about 85 ms p95 at 100 transactions a second.
       <br><br>
       <sub>FastAPI · Redis · Postgres · scikit-learn · React</sub>
       <br><br>
       <a href="https://alema-em.github.io/vigil/"><b>Live demo</b></a> · <a href="https://github.com/Alema-em/vigil">Code</a> · <a href="https://github.com/Alema-em/vigil/blob/main/docs/evaluation.md">Evaluation</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://echo-chi-ivory.vercel.app/"><img src="assets/echo.jpg" width="100%" alt="ECHO map of rescue robots and survivor signals"></a>
-      <h3>ECHO</h3>
-      Command screen for rescue robots after an earthquake that stays usable when radios drop. Solo build.
+      <a href="https://github.com/Alema-em/statesheet"><img src="assets/statesheet.jpg" width="100%" alt="statesheet page comparing a dashboard across loading, empty, error and offline states"></a>
+      <h3>statesheet</h3>
+      Open source tool on npm that screenshots every screen of a web app while loading, empty, failing, offline or full of long text. It needs no mock files.
       <br><br>
-      <sub>Next.js · TypeScript · Tailwind</sub>
+      <sub>TypeScript · Node.js · Playwright</sub>
       <br><br>
-      <a href="https://echo-chi-ivory.vercel.app/"><b>Live demo</b></a> · <a href="https://github.com/Alema-em/UXcelerate">Code</a>
+      <a href="https://www.npmjs.com/package/statesheet"><b>npm</b></a> · <a href="https://github.com/Alema-em/statesheet">Code</a>
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Alema-em/clearloop"><img src="assets/clearloop.jpg" width="100%" alt="Clearloop case screen showing who has to act next"></a>
+      <h3>Clearloop</h3>
+      Follows one health insurance approval between patient, clinic, insurer and regulator. Plain code checks the deadlines and a person approves every message. Simulated data only.
+      <br><br>
+      <sub>Next.js · TypeScript · React Three Fiber</sub>
+      <br><br>
+      <a href="https://github.com/Alema-em/clearloop"><b>Code</b></a>
+    </td>
     <td width="50%" valign="top">
       <a href="https://lama-os.vercel.app"><img src="assets/lamaos.jpg" width="100%" alt="LamaOS landing page"></a>
       <h3>LamaOS</h3>
@@ -43,6 +52,8 @@
       <br><br>
       <a href="https://lama-os.vercel.app"><b>Live demo</b></a> · <a href="https://github.com/Alema-em/LamaOs">Code</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://market-mate-beta.vercel.app"><img src="assets/marketmate.jpg" width="100%" alt="MarketMate portfolio ledger"></a>
       <h3>MarketMate</h3>
@@ -51,6 +62,15 @@
       <sub>Next.js 15 · Firebase · Gemini</sub>
       <br><br>
       <a href="https://market-mate-beta.vercel.app"><b>Live demo</b></a> · <a href="https://github.com/Alema-em/MarketMate">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://echo-chi-ivory.vercel.app/"><img src="assets/echo.jpg" width="100%" alt="ECHO map of rescue robots and survivor signals"></a>
+      <h3>ECHO</h3>
+      Command screen for rescue robots after an earthquake that stays usable when radios drop. Solo build.
+      <br><br>
+      <sub>Next.js · TypeScript · Tailwind</sub>
+      <br><br>
+      <a href="https://echo-chi-ivory.vercel.app/"><b>Live demo</b></a> · <a href="https://github.com/Alema-em/UXcelerate">Code</a>
     </td>
   </tr>
   <tr>
@@ -83,7 +103,7 @@
 ## Toolkit
 
 **Code:** TypeScript, Python, Java, JavaScript, SQL, C<br>
-**Build:** React, Next.js, Tailwind, FastAPI, Flask, Node.js, Postgres, Redis, Supabase, Firebase, Docker<br>
+**Build:** React, Next.js, Tailwind, FastAPI, Flask, Node.js, Postgres, Redis, Supabase, Firebase, Docker, Playwright<br>
 **ML and AI:** scikit-learn, LightGBM, Gemini, Ollama<br>
 **Design:** Figma, Illustrator, After Effects
 
